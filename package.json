@@ -1,0 +1,30 @@
+{
+  "name": "crashiq-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript package for crash investigations using pi-coding-agent SDK and gh CLI",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "crashiq-agent": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "node -e \"import('node:fs/promises').then(fs=>fs.rm('dist',{recursive:true,force:true}))\"",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20.10.0"
+  },
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": "^0.70.2",
+    "mustache": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.4",
+    "@types/mustache": "^4.2.6"
+  }
+}
