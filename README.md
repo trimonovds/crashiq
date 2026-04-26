@@ -26,10 +26,18 @@ TypeScript package для расследования крашей мобильн
 npm install
 ```
 
-## Тесты
+## Проверки качества
 
 ```bash
 npm test
+npm run lint
+npm run typecheck
+```
+
+Для полного прогона:
+
+```bash
+npm run verify
 ```
 
 ## Сборка

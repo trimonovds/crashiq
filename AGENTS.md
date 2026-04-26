@@ -36,3 +36,15 @@ This file defines engineering guidance for the whole repository.
 
 - Be explicit in README about prerequisites (`gh`, auth, SDK provider setup).
 - Document trade-offs and limitations instead of hiding them.
+
+## Delivery Checklist (Mandatory for every task)
+
+Before considering any task complete, you must:
+
+1. Run and pass tests (`npm test`).
+2. Run and pass linter (`npm run lint`).
+3. Run and pass typecheck (`npm run typecheck`).
+4. Synchronize documentation (README/AGENTS/prompts) with the actual code behavior and interfaces.
+
+If any item cannot be executed due to environment limitations, explicitly document the reason in the final report.
+

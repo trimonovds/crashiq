@@ -12,7 +12,10 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "clean": "node -e \"import('node:fs/promises').then(fs=>fs.rm('dist',{recursive:true,force:true}))\"",
-    "test": "vitest run"
+    "test": "vitest run",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "verify": "npm run test && npm run lint && npm run typecheck"
   },
   "engines": {
     "node": ">=20.10.0"
@@ -25,6 +28,9 @@
     "@types/node": "^24.0.0",
     "typescript": "^5.8.0",
     "vitest": "^3.2.4",
-    "@types/mustache": "^4.2.6"
+    "@types/mustache": "^4.2.6",
+    "eslint": "^9.25.0",
+    "@eslint/js": "^9.25.0",
+    "typescript-eslint": "^8.30.1"
   }
 }
