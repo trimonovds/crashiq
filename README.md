@@ -2,8 +2,6 @@
 
 TypeScript package для расследования крашей мобильных приложений через **pi-coding-agent SDK**.
 
-## Основная идея
-
 ## Implemented decisions from this thread
 
 - ✅ TypeScript package and pi SDK integration (`@mariozechner/pi-coding-agent`).
@@ -18,6 +16,8 @@ TypeScript package для расследования крашей мобильн
 - ✅ Quality gates: test + lint + typecheck (`npm run verify`).
 
 
+## Основная идея
+
 - Запускается агент через SDK `@mariozechner/pi-coding-agent` (не через бинарь).
 - Агент должен использовать `gh` CLI для работы с GitHub (issue/PR/comments/related issues).
 - Логика извлечения title/body/stacktrace вне агента **не делается**.
@@ -30,7 +30,7 @@ TypeScript package для расследования крашей мобильн
 
 ## Требования окружения
 
-- Node.js 20+
+- Node.js 20.19+
 - `gh` CLI установлен и авторизован в окружении расследования
 - доступ к LLM-провайдеру, настроенному для pi-coding-agent
 
